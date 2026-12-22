@@ -1,0 +1,4 @@
+interface:
+  display_name: "Start My Day"
+  short_description: "Check recent work and choose one starting point"
+  default_prompt: "Use $start-my-day to check where I left off and recommend one first step."

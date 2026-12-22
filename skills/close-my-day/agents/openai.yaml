@@ -1,0 +1,4 @@
+interface:
+  display_name: "Close My Day"
+  short_description: "Save verified progress, a lesson and a restart prompt"
+  default_prompt: "Use $close-my-day to wrap up my coding day and save a starting point for next time."
