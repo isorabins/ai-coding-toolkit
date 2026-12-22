@@ -1,0 +1,4 @@
+interface:
+  display_name: "Behavior-Governed Change"
+  short_description: "Agree on the behavior and prove it with examples"
+  default_prompt: "Use $behavior-governed-change to identify the outcome, what must survive, and a check that would catch a misleading success."

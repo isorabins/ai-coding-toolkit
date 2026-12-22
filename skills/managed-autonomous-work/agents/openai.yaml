@@ -1,0 +1,4 @@
+interface:
+  display_name: "Managed Autonomous Work"
+  short_description: "Work independently against agreed outcomes"
+  default_prompt: "Use $managed-autonomous-work to deliver the agreed result independently and verify it against the original examples."

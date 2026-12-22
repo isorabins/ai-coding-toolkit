@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Goal Designer"
+  short_description: "Draft a goal with a verifiable finish line"
+  default_prompt: "Use $codex-goal-designer to draft a goal with measurable results, counterexamples and stop conditions."

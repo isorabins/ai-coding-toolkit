@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human App Testing"
+  short_description: "Verify the result through the actual user journey"
+  default_prompt: "Use $human-app-testing to test the agreed journey and show what the user actually sees."

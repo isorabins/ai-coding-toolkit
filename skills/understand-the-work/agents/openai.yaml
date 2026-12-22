@@ -1,0 +1,7 @@
+interface:
+  display_name: "Understand the Work"
+  short_description: "Learn the live system through its decisive code"
+  default_prompt: "Use $understand-the-work to show me how the current task works, including the decisive code."
+
+policy:
+  allow_implicit_invocation: false

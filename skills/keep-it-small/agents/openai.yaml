@@ -1,0 +1,7 @@
+interface:
+  display_name: "Keep It Small"
+  short_description: "Deliver the smallest sufficient change"
+  default_prompt: "Use $keep-it-small to make this change with the narrowest safe scope and proportional verification."
+
+policy:
+  allow_implicit_invocation: false
